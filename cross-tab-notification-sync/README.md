@@ -4,6 +4,8 @@ A user has the app open in three tabs and marks a notification as read in one of
 
 This pattern uses [`BroadcastChannel`](https://developer.mozilla.org/en-US/docs/Web/API/BroadcastChannel) to tell the other tabs about confirmed reads. Notifications themselves still come from the server; the channel only carries read IDs between tabs of the same browser.
 
+The article [Mark as Read, Everywhere](https://violetsoloveva.substack.com/p/mark-as-read-everywhere) walks through the choices behind it (also on [dev.to](https://dev.to/grinushka/mark-as-read-everywhere-2pd)).
+
 ## Files
 
 | File | Role |
